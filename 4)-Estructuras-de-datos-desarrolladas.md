@@ -14,4 +14,5 @@ La rest api que se comunica con la base de datos fue creada en el lenguaje de Ja
 
 Si no hay ningún problema con las peticiones envía una  notificación de confirmación o de error al cliente y si es necesario envía los datos pedidos al cliente. 
 
+![Captura de pantalla_2020-08-04_18-45-00](https://user-images.githubusercontent.com/48070900/89359426-0ae41100-d683-11ea-9f55-b20689010498.png)
 
