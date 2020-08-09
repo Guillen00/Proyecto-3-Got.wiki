@@ -10,6 +10,6 @@ El **algoritmo** de generar las diferencias consiste en buscar **letra por letra
 ### Algoritmo de unificación de diferencias
 
 Este **algoritmo** consiste en una función que **recibe el historial de commits** (un json con un array de los tres arrays fundamentales del commit, los cuales se mencionaron anteriormente). Este historial de commits **se recorre en un ciclo** y en cada **iteración** se agregan las nuevas lineas en su debida posición y se eliminan aquellas líneas que fueron eliminadas.
-Al final el algoritmo una las letras finales en un solo string, y lo devuelve, este es el finalText.
+Al final el algoritmo une las letras finales en un solo string, y lo devuelve, este es el finalText.
 
 ![](https://user-images.githubusercontent.com/16198077/89726103-ef0aa300-d9d3-11ea-87a8-29376a5efaec.png)
