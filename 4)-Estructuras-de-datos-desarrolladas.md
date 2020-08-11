@@ -18,3 +18,4 @@ Si no hay ningún problema con las peticiones envía una  notificación de confi
 
 ![Captura de pantalla de 2020-08-11 00-14-24](https://user-images.githubusercontent.com/48890546/89863830-2742ea80-db68-11ea-91b2-1fccbff656c4.png)
 
+![Captura de pantalla de 2020-08-11 00-15-20](https://user-images.githubusercontent.com/48890546/89864043-7e48bf80-db68-11ea-8f51-e2ec9521eb80.png)
