@@ -1,4 +1,9 @@
-Insertar Huffman
+### Algoritmo Huffman codificación
+
+![Captura de pantalla de 2020-08-11 12-17-32](https://user-images.githubusercontent.com/48890546/89933874-f3e67700-dbcc-11ea-8dac-b6a8fc3ed036.png)
+
+### Algoritmo Huffman decodificación 
+
 
 
 ### Algoritmo de diferencias 
