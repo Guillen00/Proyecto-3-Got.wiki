@@ -1,9 +1,13 @@
 ### Algoritmo Huffman codificación
 
+falata especificar.
+
 ![Captura de pantalla de 2020-08-11 12-11-56](https://user-images.githubusercontent.com/48890546/89934046-3c9e3000-dbcd-11ea-8f0d-2375d37b2c8e.png)
 
 
 ### Algoritmo Huffman decodificación 
+
+falta especificar.
 
 ![Captura de pantalla de 2020-08-11 12-17-32](https://user-images.githubusercontent.com/48890546/89933874-f3e67700-dbcc-11ea-8dac-b6a8fc3ed036.png)
 
