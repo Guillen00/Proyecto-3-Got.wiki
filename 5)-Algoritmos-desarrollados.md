@@ -1,13 +1,12 @@
 ### Algoritmo Huffman codificación
 
-falata especificar.
+La función encode revise un string , este crea una tabla de frecuencias con las letras que dentro del string, luego de esto pasa sobre la tabla de frecuencia creando el árbol de huffman,a estos caracteres que van a ser agrgagados son codificados como su reperecentacion en valor binario y luego de esto se le da el valor ACII correspodiente para que realmente exista una compresion
 
 ![Captura de pantalla de 2020-08-11 12-11-56](https://user-images.githubusercontent.com/48890546/89934046-3c9e3000-dbcd-11ea-8f0d-2375d37b2c8e.png)
 
 
 ### Algoritmo Huffman decodificación 
 
-falta especificar.
 
 ![Captura de pantalla de 2020-08-11 12-17-32](https://user-images.githubusercontent.com/48890546/89933874-f3e67700-dbcc-11ea-8dac-b6a8fc3ed036.png)
 
